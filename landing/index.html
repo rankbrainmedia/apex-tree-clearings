@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apex Trees Count | The Peak Way</title>
+<meta name="description" content="Apex has cleared 2,292 acres of forest since 2017. A Peak Way investigation, mapped from satellite and checked by eye, with every number sourced and the data open.">
+<link rel="canonical" href="https://thepeakway.com/tree-count/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Peak Way">
+<meta property="og:title" content="Apex has cleared 2,292 acres of forest since 2017">
+<meta property="og:description" content="2.9 square miles. Mapped from satellite, checked by eye, every number sourced. Read Apex Trees Count.">
+<meta property="og:url" content="https://thepeakway.com/tree-count/">
+<meta property="og:image" content="https://thepeakway.com/tree-count/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f3ec; --ink:#14201a; --muted:#56625a; --line:#d9d3c5;
+  --forest:#16302a; --forest-2:#1f4237; --leaf:#9fd18b; --cut:#d9a441; --cream:#f5f0e4;
+  --max:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.08;margin:0 0 .4em;letter-spacing:-.01em}
+.kicker{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+
+/* nav */
+.top{background:var(--forest);color:var(--cream)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:56px}
+.brand{font-family:Fraunces,Georgia,serif;font-weight:800;font-size:20px;text-decoration:none}
+.top a.small{font-size:14px;opacity:.85}
+
+/* hero */
+.hero{background:var(--forest);color:var(--cream);padding:48px 0 72px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
+.hero .kicker{color:var(--leaf)}
+.hero h1{font-size:clamp(40px,6vw,72px);font-weight:800;margin:14px 0 18px}
+.hero h1 em{font-style:normal;color:var(--cut)}
+.lede{font-size:20px;color:#cfd8d0;max-width:34ch;margin:0 0 28px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:15px 24px;border-radius:999px;font-weight:700;text-decoration:none;font-size:16px;border:2px solid transparent;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn-primary{background:var(--cut);color:#1b1407}
+.btn-primary:hover{background:#e7b558}
+.btn-ghost{border-color:rgba(245,240,228,.4);color:var(--cream)}
+.btn-ghost:hover{background:rgba(245,240,228,.08)}
+.byline{margin-top:22px;font-size:14px;color:#a9b6ad}
+
+/* before/after */
+.ba{position:relative;aspect-ratio:1/1;border-radius:14px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.35);user-select:none;--pos:50%}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ba .after{clip-path:inset(0 0 0 var(--pos))}
+.ba .bar{position:absolute;top:0;bottom:0;left:var(--pos);width:3px;margin-left:-1.5px;background:var(--cream);pointer-events:none}
+.ba .bar::after{content:"\2194";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:44px;height:44px;border-radius:50%;background:var(--cream);color:var(--forest);display:grid;place-items:center;font-size:22px;font-weight:700;box-shadow:0 4px 12px rgba(0,0,0,.3)}
+.ba .tag{position:absolute;top:14px;padding:5px 11px;border-radius:999px;background:rgba(10,20,15,.75);color:var(--cream);font-size:13px;font-weight:700;pointer-events:none}
+.ba .tag.l{left:14px}.ba .tag.r{right:14px}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.ba input:focus-visible + .bar{outline:3px solid var(--cut)}
+.cap{font-size:13px;color:#a9b6ad;margin-top:12px}
+
+/* stats */
+.stats{background:var(--cream);border-bottom:1px solid var(--line)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.stat{padding:34px 20px;border-left:1px solid var(--line)}
+.stat:first-child{border-left:0}
+.stat b{display:block;font-family:Fraunces,Georgia,serif;font-size:clamp(30px,3.6vw,44px);font-weight:800;line-height:1;color:var(--forest)}
+.stat span{display:block;margin-top:8px;font-size:15px;color:var(--muted)}
+
+section{padding:88px 0}
+.sec-head{max-width:720px;margin-bottom:40px}
+.sec-head .kicker{color:#8a6a1f}
+.sec-head h2{font-size:clamp(30px,4vw,46px);margin-top:10px}
+.sec-head p{color:var(--muted);font-size:18px;margin:0}
+
+/* chart */
+.chart{display:grid;grid-template-columns:repeat(10,1fr);gap:10px;align-items:end;height:320px;padding-top:28px;border-bottom:2px solid var(--ink)}
+.col{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%}
+.col .v{font-size:14px;font-weight:700;margin-bottom:6px}
+.col .b{width:100%;background:var(--forest-2);border-radius:5px 5px 0 0;transform-origin:bottom;transform:scaleY(0);transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.chart.on .b{transform:scaleY(1)}
+.col.peak .b{background:var(--cut)}
+.col.part .b{background:repeating-linear-gradient(45deg,var(--forest-2) 0 6px,#3d6457 6px 12px)}
+.years{display:grid;grid-template-columns:repeat(10,1fr);gap:10px;margin-top:8px;font-size:14px;color:var(--muted);text-align:center}
+.legend{margin-top:16px;font-size:14px;color:var(--muted)}
+
+/* findings */
+.find{background:var(--cream);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:28px}
+.card .n{font-family:Fraunces,Georgia,serif;font-size:42px;font-weight:800;color:var(--forest);line-height:1}
+.card h3{font-size:22px;margin:14px 0 8px}
+.card p{margin:0;color:var(--muted);font-size:16px}
+.card.wide{grid-column:span 2;background:var(--forest);color:var(--cream);border:0}
+.card.wide .n{color:var(--cut)}
+.card.wide p{color:#cfd8d0}
+
+/* contrast */
+.vs{display:grid;grid-template-columns:1fr auto 1fr;gap:28px;align-items:center;text-align:center}
+.vs .side b{display:block;font-family:Fraunces,Georgia,serif;font-size:clamp(48px,8vw,96px);font-weight:800;line-height:1}
+.vs .side span{display:block;margin-top:10px;color:var(--muted);font-size:17px}
+.vs .lost b{color:#8f2f1d}.vs .planted b{color:#3f7a3a}
+.vs .mid{font-family:Fraunces,Georgia,serif;font-size:28px;color:var(--muted)}
+
+/* trust */
+.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+.trust div{border-top:3px solid var(--forest);padding-top:16px}
+.trust h3{font-size:20px}
+.trust p{margin:0;color:var(--muted);font-size:15px}
+
+/* final */
+.final{background:var(--forest);color:var(--cream);text-align:center}
+.final h2{font-size:clamp(34px,5vw,58px);max-width:18ch;margin:0 auto 18px}
+.final p{color:#cfd8d0;font-size:19px;max-width:52ch;margin:0 auto 32px}
+.final .ctas{justify-content:center}
+.share{margin-top:40px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center;font-size:14px;color:#a9b6ad}
+.share a,.share button{font:inherit;font-weight:700;color:var(--cream);background:rgba(245,240,228,.08);border:1px solid rgba(245,240,228,.25);padding:9px 16px;border-radius:999px;text-decoration:none;cursor:pointer}
+.share a:hover,.share button:hover{background:rgba(245,240,228,.16)}
+
+/* notes */
+.notes{padding:56px 0 72px;font-size:14px;color:var(--muted)}
+.notes h2{font-size:22px;color:var(--ink)}
+.notes ol{padding-left:20px;margin:0 0 24px;max-width:80ch}
+.notes li{margin-bottom:6px}
+sup a{color:#8a6a1f;text-decoration:none;font-size:.75em;font-weight:700;margin-left:1px}
+
+@media (max-width:900px){
+  .hero .wrap{grid-template-columns:1fr;gap:36px}
+  .stats .wrap{grid-template-columns:repeat(2,1fr)}
+  .stat:nth-child(3){border-left:0}
+  .stat:nth-child(n+3){border-top:1px solid var(--line)}
+  .cards{grid-template-columns:1fr}
+  .card.wide{grid-column:auto}
+  .trust{grid-template-columns:repeat(2,1fr)}
+  section{padding:64px 0}
+}
+@media (max-width:560px){
+  body{font-size:16px}
+  .wrap{padding:0 16px}
+  .chart,.years{gap:4px}
+  .chart{height:240px}
+  .col .v{font-size:11px}
+  .years{font-size:11px}
+  .vs{grid-template-columns:1fr;gap:12px}
+  .trust{grid-template-columns:1fr}
+  .btn{width:100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){.col .b{transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="https://thepeakway.com/">The Peak Way</a>
+    <a class="small" href="#data">Get the data</a>
+  </div>
+</header>
+
+<main>
+<section class="hero" style="padding-top:48px">
+  <div class="wrap">
+    <div>
+      <div class="kicker">A Peak Way investigation · Apex Trees Count</div>
+      <h1>Apex has cleared <em>2,292&nbsp;acres</em> of forest since&nbsp;2017.</h1>
+      <p class="lede">That's 2.9 square miles, about 1,400 football fields. We mapped every clearing from satellite, checked them by eye, and traced each one to the approval behind it.<sup><a href="#n1">1</a></sup></p>
+      <div class="ctas">
+        <a class="btn btn-primary" href="https://thepeakway.com/tree-count/" data-cta="read-hero">Read the report &rarr;</a>
+        <a class="btn btn-ghost" href="#map">See the numbers</a>
+      </div>
+      <p class="byline">By Adam Whitaker · Data through October 24, 2026 · Data and code are public</p>
+    </div>
+    <figure style="margin:0">
+      <div class="ba" id="ba">
+        <img src="img/before.jpg" alt="Aerial photo, fall 2022: dense forest in west Apex" width="456" height="456">
+        <img class="after" src="img/after.jpg" alt="The same ground in July 2025: a cleared site with a new high school" width="456" height="456">
+        <span class="tag l">Fall 2022</span><span class="tag r">July 2025</span>
+        <input type="range" min="0" max="100" value="50" aria-label="Drag to compare 2022 and 2025">
+        <span class="bar"></span>
+      </div>
+      <figcaption class="cap">Drag to compare. 45 acres cleared for Felton Grove High School. Yellow is the outline our detection drew. USDA NAIP aerial photos.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<div class="stats" id="map">
+  <div class="wrap">
+    <div class="stat"><b>2,292 ac</b><span>forest cleared, 2017 to Oct 2026<sup><a href="#n1">1</a></sup></span></div>
+    <div class="stat"><b>456 ac</b><span>in 2025 alone, the biggest year<sup><a href="#n1">1</a></sup></span></div>
+    <div class="stat"><b>58% &rarr; 38%</b><span>tree canopy in town limits, 2010 to now<sup><a href="#n2">2</a></sup></span></div>
+    <div class="stat"><b>98.5%</b><span>of sampled acres confirmed cleared by eye<sup><a href="#n3">3</a></sup></span></div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Year by year</div>
+      <h2>2025 cleared more forest than any year we measured.</h2>
+      <p>Acres of forest cleared in patches of an acre or more, by year first seen bare.</p>
+    </div>
+    <div class="chart" id="chart" role="img" aria-label="Acres cleared per year: 2017 112, 2018 240, 2019 93, 2020 279, 2021 178, 2022 190, 2023 286, 2024 200, 2025 456, 2026 through October 256."></div>
+    <div class="years" id="years" aria-hidden="true"></div>
+    <p class="legend">Gold: the peak year. Striped: 2026, through October 24 and provisional.<sup><a href="#n1">1</a></sup></p>
+  </div>
+</section>
+
+<section class="find">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">What the report finds</div>
+      <h2>The clearing isn't slowing down. Much more is already approved.</h2>
+    </div>
+    <div class="cards">
+      <div class="card wide">
+        <div class="n">1,562 ac</div>
+        <h3>of forest is still standing inside projects the Town has already approved.</h3>
+        <p>Based on how earlier approvals played out, we project 1,320 to 1,970 more acres could come down. No new vote is needed.<sup><a href="#n4">4</a></sup></p>
+      </div>
+      <div class="card">
+        <div class="n">38 of 78</div>
+        <h3>rezonings we read were approved for mass grading.</h3>
+        <p>Whole sites scraped at once, rather than in phases.<sup><a href="#n5">5</a></sup></p>
+      </div>
+      <div class="card">
+        <div class="n">21 mo</div>
+        <h3>median wait from approval to the bulldozers.</h3>
+        <p>By year three, the typical approved project had cleared 44% of its forest.<sup><a href="#n6">6</a></sup></p>
+      </div>
+      <div class="card">
+        <div class="n">1,103</div>
+        <h3>quotes from Town case files on tree protection.</h3>
+        <p>We read what each rezoning promised to keep, and compared it with what's standing now.<sup><a href="#n5">5</a></sup></p>
+      </div>
+      <div class="card">
+        <div class="n">$35.4M</div>
+        <h3>a year in benefits from Apex's trees, by the County's estimate.</h3>
+        <p>Mostly stormwater: the canopy soaks up about 197 million gallons a year.<sup><a href="#n7">7</a></sup></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Planting vs. cutting</div>
+      <h2>The Town's tree giveaway can't keep up.</h2>
+    </div>
+    <div class="vs">
+      <div class="side lost"><b>~250,000</b><span>trees in forest cleared since 2020 (rough estimate)<sup><a href="#n8">8</a></sup></span></div>
+      <div class="mid">vs.</div>
+      <div class="side planted"><b>748</b><span>trees given out by Plant the Peak since 2021. About 4.6 acres' worth.<sup><a href="#n8">8</a></sup></span></div>
+    </div>
+  </div>
+</section>
+
+<section class="find" id="data">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">How we know</div>
+      <h2>Every number has a source. Check our work.</h2>
+    </div>
+    <div class="trust">
+      <div><h3>Satellite, then aerial</h3><p>Sentinel-2 satellite imagery since 2017, cross-checked against USDA aerial photos and Wake County's canopy study.</p></div>
+      <div><h3>375 checks by eye</h3><p>Before-and-after pictures for every clearing in the published count, a random sample, and every clearing over 10 acres.</p></div>
+      <div><h3>Tied to approvals</h3><p>Each clearing matched to county parcels and the Town rezoning or site plan that allowed it.</p></div>
+      <div><h3>Open data and code</h3><p>Outlines, tables, pictures and the full pipeline. <a href="https://github.com/rankbrainmedia/apex-tree-clearings">Download it on GitHub</a>.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <div class="kicker" style="color:var(--leaf)">Apex Trees Count</div>
+    <h2>See where the forest went, and what's next.</h2>
+    <p>The full report has the maps, the approvals behind each clearing, and what the Town's rules did and didn't protect.</p>
+    <div class="ctas">
+      <a class="btn btn-primary" href="https://thepeakway.com/tree-count/" data-cta="read-final">Read the report &rarr;</a>
+      <a class="btn btn-ghost" href="https://github.com/rankbrainmedia/apex-tree-clearings">Get the data</a>
+    </div>
+    <div class="share">
+      <span>Share it:</span>
+      <a id="sh-x" target="_blank" rel="noopener">X</a>
+      <a id="sh-fb" target="_blank" rel="noopener">Facebook</a>
+      <a id="sh-mail">Email</a>
+      <button id="sh-copy" type="button">Copy link</button>
+    </div>
+  </div>
+</section>
+
+<footer class="notes">
+  <div class="wrap">
+    <h2>Notes</h2>
+    <ol>
+      <li id="n1">Forest in patches of an acre or more that stayed bare for about a year, from a 2017 Sentinel-2 baseline, inside Apex town limits and ETJ. Not the same measurement as the published v1.1 count (929 acres, 2022 aerial baseline, late 2022 to October 2026). 2025 and 2026 are provisional; 2026 runs through October 24. Football fields are a scale comparison only.</li>
+      <li id="n2">2010 is Wake County's figure. "Now" (37.9%) is our estimate: the County's 2020 canopy less clearings detected since. It adds no regrowth and misses cuts under an acre.</li>
+      <li id="n3">A random sample of 100 clearings plus every other clearing over 10 acres from the 2017 to 2026 series, reviewed by the author on aerial and satellite image pairs. Approximate 95% interval: 93.6% to 99.7%.</li>
+      <li id="n4">1,562 acres is measured: forest standing inside cases approved since October 2017. The range is a projection. The low end assumes these cases clear the share earlier approvals have; the high end assumes all forest outside each case's required conservation area is cleared.</li>
+      <li id="n5">Conditional zoning cases approved on or after December 3, 2019 with 2 acres or more of 2017 forest. Grading from the approved plan set where there is one, else the case file. Each quote was found word for word on its page.</li>
+      <li id="n6">46 first-time approvals; a small sample. 21 months is the median among the 22 cases that have started clearing; counting cases still waiting, it is 27 months.</li>
+      <li id="n7">Wake County's modelled estimate (i-Tree), inside town limits as of 2020. Not money the Town spends or saves.</li>
+      <li id="n8">The 250,000 figure is a rough estimate: the release's trees-per-acre formula applied to the 1,846 acres cleared since 2020. Plant the Peak counts one map point as one tree. A planted sapling is not a mature tree, and yard trees are not a forest.</li>
+    </ol>
+    <p>Credits: Contains modified Copernicus Sentinel data 2017 to 2026 (ESA), via Microsoft Planetary Computer. USDA NAIP. Wake County and Chatham County parcels. Town of Apex boundary and case layers. USDA Forest Service FIA.</p>
+  </div>
+</footer>
+</main>
+
+<script>
+(function(){
+  // Change this one line if the report lives at a different URL.
+  var REPORT_URL = 'https://thepeakway.com/tree-count/';
+  var SHARE_TEXT = 'Apex has cleared 2,292 acres of forest since 2017. Mapped from satellite, checked by eye:';
+
+  // before/after slider
+  var ba = document.getElementById('ba'), r = ba.querySelector('input');
+  r.addEventListener('input', function(){ ba.style.setProperty('--pos', r.value + '%'); });
+
+  // chart
+  var data = [[2017,112],[2018,240],[2019,93],[2020,279],[2021,178],[2022,190],[2023,286],[2024,200],[2025,456],[2026,256]];
+  var max = 456, chart = document.getElementById('chart'), years = document.getElementById('years');
+  data.forEach(function(d){
+    var c = document.createElement('div');
+    c.className = 'col' + (d[0]===2025 ? ' peak' : '') + (d[0]===2026 ? ' part' : '');
+    c.innerHTML = '<span class="v">' + d[1] + '</span><div class="b" style="height:' + (d[1]/max*88) + '%"></div>';
+    chart.appendChild(c);
+    var y = document.createElement('span'); y.textContent = d[0] === 2026 ? '2026*' : d[0]; years.appendChild(y);
+  });
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function(es, o){ es.forEach(function(e){ if(e.isIntersecting){ chart.classList.add('on'); o.disconnect(); } }); }, {threshold:.3}).observe(chart);
+  } else { chart.classList.add('on'); }
+
+  // share links
+  var u = encodeURIComponent(REPORT_URL), t = encodeURIComponent(SHARE_TEXT);
+  document.getElementById('sh-x').href = 'https://twitter.com/intent/tweet?text=' + t + '&url=' + u;
+  document.getElementById('sh-fb').href = 'https://www.facebook.com/sharer/sharer.php?u=' + u;
+  document.getElementById('sh-mail').href = 'mailto:?subject=' + encodeURIComponent('Apex Trees Count') + '&body=' + t + '%20' + u;
+  var cp = document.getElementById('sh-copy');
+  cp.addEventListener('click', function(){
+    try { navigator.clipboard.writeText(REPORT_URL).then(function(){ cp.textContent = 'Copied'; }); }
+    catch(e){ prompt('Copy this link:', REPORT_URL); }
+  });
+})();
+</script>
+</body>
+</html>
