@@ -71,3 +71,19 @@ baseline).** In 2010-2020 the County's figures put it 22% below Apex (1.81% agai
   least half canopy), baseline composite 2020Q2, detection from 2020Q3, stable-forest reference required to be dense in
   every summer composite (with it every Q2/Q3 composite passes the leaf-on test, as in the release; the count is the
   same either way). Reflectance offset by processing baseline, as in release-v2's 2017 series.
+
+## Before and after Holly Springs' March 1, 2022 UDO
+
+Share of 2020 canopy cleared per year, by quarter first seen (main run; stricter baseline in brackets):
+
+| Period | Apex | Holly Springs | Holly Springs as share of Apex |
+|---|---|---|---|
+| County study, 2010-2020 (different measure) | 2.33% | 1.81% | 0.78 |
+| Jul 2020 - Mar 2022 (before the UDO) | 2.50% [2.23] | 3.76% [3.23] | 1.50 [1.45] |
+| Apr 2022 - Dec 2023 | 3.15% [2.88] | 2.55% [1.89] | 0.81 [0.66] |
+| Jan 2024 - Oct 2026 | 2.61% [2.48] | 1.61% [1.46] | 0.62 [0.59] |
+| of which Jan 2025 - Oct 2026 | 3.33% [3.17] | 1.24% [1.08] | 0.37 [0.34] |
+
+Consistent with the UDO slowing clearing in Holly Springs; it does not show cause. Projects complete before March 1, 2022
+kept the old rules, and other things changed too (land left, roads, the market). The two NC 540 clearings (about 33 acres)
+fall in the first period; without them Holly Springs is still above Apex there (about 3.4%).
