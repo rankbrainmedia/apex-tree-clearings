@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tree Canopy: Apex vs. Holly Springs</title>
+<style>
+:root{
+  --surface:#fbf8f1; --ink:#15211b; --muted:#56625a; --line:#ddd6c6;
+  --band:#16302a; --cream:#f5f0e4; --leaf:#9fd18b;
+  --apex:#f47230; --hs:#257de0;
+}
+*{box-sizing:border-box;margin:0}
+body{width:1080px;height:1080px;background:var(--surface);color:var(--ink);font-family:Inter,sans-serif;-webkit-font-smoothing:antialiased}
+.band{background:var(--band);color:var(--cream);padding:56px 64px 44px}
+.brand{font-size:20px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--leaf)}
+h1{font-family:"Bitstream Charter",Charter,Georgia,serif;font-weight:700;font-size:56px;line-height:1.08;margin-top:18px;letter-spacing:-.01em}
+.sub{font-size:24px;color:#cfd8d0;margin-top:14px}
+.body{padding:34px 64px 0}
+.legend{display:flex;gap:34px;font-size:22px;font-weight:600;margin-bottom:22px}
+.legend span{display:flex;align-items:center;gap:10px}
+.sw{width:22px;height:22px;border-radius:4px;display:inline-block}
+.row{display:grid;grid-template-columns:300px 1fr;gap:28px;align-items:center;padding:18px 0;border-top:1px solid var(--line)}
+.row:first-of-type{border-top:0}
+.period{font-size:23px;font-weight:600;line-height:1.25}
+.period small{display:block;font-size:17px;font-weight:500;color:var(--muted);margin-top:4px}
+.bars{display:flex;flex-direction:column;gap:6px}
+.bar{display:flex;align-items:center;gap:12px;height:34px}
+.fill{height:100%;border-radius:0 4px 4px 0}
+.val{font-size:24px;font-weight:700;font-variant-numeric:tabular-nums;color:var(--ink)}
+.last{background:#f1ece0;margin:0 -20px;padding:18px 20px;border-radius:8px;border-top:0}
+.marker{display:flex;align-items:center;gap:14px;margin:4px 0;font-size:18px;font-weight:600;color:var(--band)}
+.marker::before,.marker::after{content:"";flex:1;border-top:2px dashed #8aa596}
+.marker b{white-space:nowrap}
+.foot{position:absolute;left:64px;right:64px;bottom:40px;font-size:16px;line-height:1.45;color:var(--muted)}
+.foot strong{color:var(--ink)}
+</style>
+</head>
+<body>
+<div class="band">
+  <div class="brand">The Peak Weekly</div>
+  <h1>Tree Canopy · Apex vs. Holly Springs since 2020</h1>
+  <div class="sub">Share of each town's 2020 tree canopy cleared per year</div>
+</div>
+<div class="body">
+  <div class="legend"><span><i class="sw" style="background:var(--apex)"></i>Apex</span><span><i class="sw" style="background:var(--hs)"></i>Holly Springs</span></div>
+  <div id="rows"></div>
+</div>
+<div class="foot">
+  Same satellite method for both towns: Sentinel-2 imagery, forest cleared in patches of an acre or more, measured against Wake County's 2020 canopy map. Data through Oct. 24, 2026. Shows timing, not proof of cause.<br>
+  <strong>The Peak Weekly</strong> · Data and code: github.com/rankbrainmedia/apex-tree-clearings
+</div>
+<script>
+const data = [
+  {p:"Jul 2020 – Mar 2022", note:"Before Holly Springs' new rules", a:2.5, h:3.8},
+  {marker:"March 1, 2022: Holly Springs' new rules require tree preservation areas: 20% in most neighborhoods"},
+  {p:"Apr 2022 – Dec 2023", a:3.2, h:2.6},
+  {p:"2024 – Oct 2026", a:2.6, h:1.6},
+  {p:"2025 – Oct 2026", note:"Most recent", a:3.3, h:1.2, last:true},
+];
+const max = 4.0, W = 560;
+const el = document.getElementById('rows');
+for (const d of data) {
+  if (d.marker) { el.insertAdjacentHTML('beforeend', `<div class="marker"><b>${d.marker}</b></div>`); continue; }
+  const bar = (v, c) => `<div class="bar"><div class="fill" style="width:${v / max * W}px;background:var(--${c})"></div><span class="val">${v.toFixed(1)}%</span></div>`;
+  el.insertAdjacentHTML('beforeend', `<div class="row${d.last ? ' last' : ''}"><div class="period">${d.p}${d.note ? `<small>${d.note}</small>` : ''}</div><div class="bars">${bar(d.a, 'apex')}${bar(d.h, 'hs')}</div></div>`);
+}
+</script>
+</body>
+</html>
