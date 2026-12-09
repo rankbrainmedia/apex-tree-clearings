@@ -1,0 +1,3 @@
+town,acres,canopy_2010_pct_county,canopy_2020_pct_county,canopy_2020_acres_grid,canopy_2020_pct_grid,forest_cells_2020_acres,baseline_ambiguous_acres,cleared_cells_acres,canopy_cleared_acres,canopy_cleared_confirmed_acres,share_of_2020_canopy_cleared_pct,est_canopy_now_pct,points_2020_to_now,points_per_year_2020_to_now,share_of_canopy_lost_per_year_2020_to_now_pct,points_per_year_2010_2020_county,share_of_canopy_lost_per_year_2010_2020_county_pct
+Apex,16219,58.2,44.6,7229,44.6,7121,1538,1262,1246,1193,17.2,36.9,-7.7,-1.22,2.73,-1.36,2.33
+Holly Springs,11910,56.7,46.5,5539,46.5,5478,997,879,863,853,15.6,39.3,-7.2,-1.15,2.47,-1.03,1.81

@@ -1,0 +1,29 @@
+                                                        0              1
+town                                                 Apex  Holly Springs
+acres                                               16219          11910
+canopy_2010_pct_county                               58.2           56.7
+canopy_2020_pct_county                               44.6           46.5
+canopy_2020_acres_grid                               7229           5539
+canopy_2020_pct_grid                                 44.6           46.5
+forest_cells_2020_acres                              7121           5478
+baseline_ambiguous_acres                             1538            997
+cleared_cells_acres                                  1262            879
+canopy_cleared_acres                                 1246            863
+canopy_cleared_confirmed_acres                       1193            853
+share_of_2020_canopy_cleared_pct                     17.2           15.6
+est_canopy_now_pct                                   36.9           39.3
+points_2020_to_now                                   -7.7           -7.2
+points_per_year_2020_to_now                         -1.22          -1.15
+share_of_canopy_lost_per_year_2020_to_now_pct        2.73           2.47
+points_per_year_2010_2020_county                    -1.36          -1.03
+share_of_canopy_lost_per_year_2010_2020_county_pct   2.33           1.81
+town   Apex  Holly Springs
+year                      
+2020   30.9           54.4
+2021  222.9          200.7
+2022  199.0          228.0
+2023  262.3          128.7
+2024   93.7          126.3
+2025  246.7           61.0
+2026  190.4           63.5
+quarters: 2020Q2*:17/35 cov97.6% fp0.0 2020Q3*:22/35 cov98.1% fp0.0 2020Q4:21/37 cov94.4% fp0.0 2021Q1:15/36 cov95.8% fp0.04 2021Q2*:22/36 cov98.4% fp0.04 2021Q3*:26/36 cov96.9% fp0.0 2021Q4:19/37 cov92.8% fp0.0 2022Q1:12/35 cov98.5% fp0.07 2022Q2*:21/36 cov99.9% fp0.0 2022Q3*:24/37 cov99.8% fp0.0 2022Q4:22/37 cov100.0% fp0.0 2023Q1:23/35 cov100.0% fp0.02 2023Q2*:19/36 cov99.8% fp0.02 2023Q3*:25/37 cov99.9% fp0.0 2023Q4:24/37 cov100.0% fp0.02 2024Q1:18/36 cov100.0% fp0.05 2024Q2*:24/36 cov99.9% fp0.0 2024Q3*:23/34 cov99.9% fp0.0 2024Q4:27/37 cov100.0% fp0.01 2025Q1:22/34 cov100.0% fp0.03 2025Q2*:21/42 cov99.8% fp0.01 2025Q3*:30/47 cov99.9% fp0.0 2025Q4:23/45 cov100.0% fp0.03 2026Q1:19/38 cov100.0% fp0.04 2026Q2*:27/43 cov99.8% fp0.01 2026Q3*:24/42 cov99.8% fp0.0 2026Q4:9/12 cov100.0% fp0.0
